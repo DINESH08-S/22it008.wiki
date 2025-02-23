@@ -9,3 +9,5 @@
 ![image](https://github.com/user-attachments/assets/4421e322-cb41-4f0c-8dcd-41ffce4dd578)
 5 git commit
 ![image](https://github.com/user-attachments/assets/62d7371c-118e-498d-99c8-3565834b363d)
+6 git short
+![image](https://github.com/user-attachments/assets/d8417672-70b2-4aaa-8a68-d045ca36c90b)
