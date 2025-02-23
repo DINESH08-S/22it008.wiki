@@ -11,3 +11,5 @@
 ![image](https://github.com/user-attachments/assets/62d7371c-118e-498d-99c8-3565834b363d)
 6 git short
 ![image](https://github.com/user-attachments/assets/d8417672-70b2-4aaa-8a68-d045ca36c90b)
+7 git push
+![image](https://github.com/user-attachments/assets/9e3d648c-1450-4bb7-b455-ecc7b3db4a1c)
