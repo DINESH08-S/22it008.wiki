@@ -37,3 +37,6 @@ DOCKER PS
 
 DOCKER run -d -p 80-:80 DOCKER/GETTING-STARTED
 ![image](https://github.com/user-attachments/assets/262cc0cb-0497-4c3b-9934-215b3b177553)
+
+DOCKER LOGIN LOGOUT
+![image](https://github.com/user-attachments/assets/4d0d9918-2b34-4b65-b085-b90f6ae2f6e2)
