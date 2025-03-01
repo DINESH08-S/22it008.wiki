@@ -35,3 +35,5 @@ DOCKER PULL -D DOCKER/GETTING-STARTED
 DOCKER PS
 ![image](https://github.com/user-attachments/assets/45fed72c-f1fe-44bf-b500-112954625703)
 
+DOCKER run -d -p 80-:80 DOCKER/GETTING-STARTED
+![image](https://github.com/user-attachments/assets/262cc0cb-0497-4c3b-9934-215b3b177553)
