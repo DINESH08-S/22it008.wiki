@@ -26,4 +26,12 @@ DOCKER PS -a
 DOCKER RM (CONTAINER ID)
 ![image](https://github.com/user-attachments/assets/18c1727f-7be8-4ad8-9bef-2d25e25e147b)
 
+DOCKER PULL DOCKER/GETTING-STARTED
+![image](https://github.com/user-attachments/assets/95c2dfaf-2b5e-4d44-97a9-0fa13fb7258a)
+
+DOCKER PULL -D DOCKER/GETTING-STARTED
+![image](https://github.com/user-attachments/assets/637da74a-616d-49a1-b15b-fdf016f2cc5b)
+
+DOCKER PS
+![image](https://github.com/user-attachments/assets/45fed72c-f1fe-44bf-b500-112954625703)
 
